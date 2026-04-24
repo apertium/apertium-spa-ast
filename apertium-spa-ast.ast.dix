@@ -14924,6 +14924,1052 @@
   </e>
     </pardef>
 
+<pardef n="ct/ener__vblex">
+<e r="LR">
+        <p>
+          <l>o</l> 
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e r="LR">
+        <p>
+          <l>eo</l> 
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+      <e>
+        <p>
+          <l>engo</l> 
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+      
+   <e>
+        <p>
+          <l>éngo</l>
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/><j/></r>
+        </p>
+        <par n="cliticos_ast"/>
+      </e>
+<e>
+        <p>
+          <l>ienes</l> 
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>
+  <e>
+        <p>
+          <l>iénes</l>
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+        <par n="cliticos_ast"/>
+      </e>
+
+      <e>
+        <p>
+          <l>ién</l> 
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p3"/><s n="sg"/></r> 
+        </p>
+      </e>
+  <e>
+        <p>
+          <l>ien</l>
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+        <par n="cliticos_ast_1_clitico"/>
+      </e>
+  <e>
+        <p>
+          <l>ién</l>
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+        <par n="cliticos_ast_2_cliticos"/>
+      </e>
+
+
+      <e>
+        <p>
+          <l>enemos</l> 
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+ <e>
+        <p>
+          <l>enémos</l>
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+        <par n="cliticos_sin_nos_ast"/>
+      </e>
+ <e>
+        <p>
+          <l>enémo</l>
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+        <par n="cliticos_nos_ast"/>
+      </e>
+
+
+      <e>
+        <p>
+          <l>enéis</l> 
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+ <e>
+        <p>
+          <l>enéis</l>
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+        <par n="cliticos_ast"/>
+      </e>
+
+      <e>
+        <p>
+          <l>ienen</l> 
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p3"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+ <e>
+        <p>
+          <l>iénen</l>
+          <r>ener<s n="vblex"/><s n="pri"/><s n="p3"/><s n="pl"/><j/></r>
+        </p>
+        <par n="cliticos_ast"/>
+      </e>
+  
+      <e>
+        <p>
+          <l>uvi</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+ <e>
+        <p>
+          <l>úvi</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="sg"/><j/></r>
+        </p>
+        <par n="cliticos_ast"/>
+      </e>
+
+
+<e r="LR">
+        <p>
+          <l>evi</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e r="LR">
+        <p>
+          <l>évi</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="sg"/><j/></r>
+        </p>
+        <par n="cliticos_ast"/>
+      </e>
+
+      <e>
+        <p>
+          <l>uvisti</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>uvísti</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+        <par n="cliticos_ast"/>
+      </e>
+
+<e r="LR">
+        <p>
+          <l>uviesti</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>
+
+<e r="LR">
+        <p>
+          <l>uviésti</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p2"/><s n="sg"/><j/></r> 
+        </p>
+ <par n="cliticos_ast"/>
+</e>
+
+     <e>
+        <p>
+          <l>uvo</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p3"/><s n="sg"/></r>
+        </p>
+      </e>
+ <e>
+        <p>
+          <l>úvo</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+ <par n="cliticos_ast"/>
+</e>
+<e r="LR">
+        <p>
+          <l>evo</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p3"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e r="LR">
+        <p>
+          <l>évo</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+ <par n="cliticos_ast"/>
+
+      </e>
+
+      <e>
+        <p>
+          <l>uvimos</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+   <e>
+        <p>
+          <l>uvímos</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+ <par n="cliticos_sin_nos_ast"/>
+</e>
+
+ <e>
+        <p>
+          <l>uvímo</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+</e>
+
+<e r="LR">
+        <p>
+          <l>uviemos</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e r="LR">
+        <p>
+          <l>uviémos</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_sin_nos_ast"/>
+  </e>
+<e r="LR">
+        <p>
+          <l>uviémo</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>uvistis</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+  <e>
+        <p>
+          <l>uvístis</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+<e r="LR">
+        <p>
+          <l>uviestis</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+<e r="LR">
+        <p>
+          <l>uviéstis</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>uvieron</l> 
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p3"/><s n="pl"/></r> 
+        </p>
+      </e>
+  <e>
+        <p>
+          <l>uviéron</l>
+          <r>ener<s n="vblex"/><s n="ifi"/><s n="p3"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>enía</l> 
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+ <e>
+        <p>
+          <l>enía</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p1"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>eníes</l> 
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>
+ <e>
+        <p>
+          <l>eníes</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>enía</l> 
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p3"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>enía</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>eníamos</l> 
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>eníamos</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_sin_nos_ast"/>
+</e>
+<e>
+        <p>
+          <l>eníamo</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+  </e>
+
+<e r="LR">
+        <p>
+          <l>eníemos</l> 
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+<e r="LR">
+        <p>
+          <l>eníemos</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_sin_nos_ast"/>
+  </e>
+<e r="LR">
+        <p>
+          <l>eníemo</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>eníais</l> 
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>eníais</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+<e r="LR">
+        <p>
+          <l>eníeis</l> 
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e r="LR">
+        <p>
+          <l>eníeis</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>eníen</l> 
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p3"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>eníen</l>
+          <r>ener<s n="vblex"/><s n="pii"/><s n="p3"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+	  
+      <e>
+        <p>
+          <l>uviera</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+
+    <e>
+        <p>
+          <l>uviéra</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+<e r="LR">
+        <p>
+          <l>uviere</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e r="LR">
+        <p>
+          <l>uviére</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e r="LR">
+        <p>
+          <l>uvieras</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>	  
+
+  <e r="LR">
+        <p>
+          <l>uviéras</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+<e>
+        <p>
+          <l>uvieres</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>	  
+
+<e>
+        <p>
+          <l>uviéres</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>uviera</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p3"/><s n="sg"/></r> 
+        </p>
+      </e>	  	  
+
+  <e>
+        <p>
+          <l>uviéra</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+<e r="LR">
+        <p>
+          <l>uviere</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p3"/><s n="sg"/></r> 
+        </p>
+      </e>
+
+<e r="LR">
+        <p>
+          <l>uviére</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>uviéramos</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+  <e>
+        <p>
+          <l>uviéramos</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_sin_nos_ast"/>
+  </e>
+
+ <e>
+        <p>
+          <l>uviéramo</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+  </e>
+
+
+<e r="LR">
+        <p>
+          <l>uviéremos</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e r="LR">
+        <p>
+          <l>uviéremos</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_sin_nos_ast"/>
+  </e>
+
+<e r="LR">
+        <p>
+          <l>uviéremo</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>uvierais</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>uviérais</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+<e r="LR">
+        <p>
+          <l>uviereis</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>	  
+
+<e r="LR">
+        <p>
+          <l>uviéreis</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e r="LR">
+        <p>
+          <l>uvieran</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p3"/><s n="pl"/></r> 
+        </p>
+      </e>	  
+
+<e r="LR">
+        <p>
+          <l>uviéran</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p3"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+<e>
+        <p>
+          <l>uvieren</l> 
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p3"/><s n="pl"/></r> 
+        </p>
+      </e>	  
+<e>
+        <p>
+          <l>uviéren</l>
+          <r>ener<s n="vblex"/><s n="pis"/><s n="p3"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+	  
+      <e>
+        <p>
+          <l>enga</l> 
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>énga</l>
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p1"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+
+      <e>
+        <p>
+          <l>engas</l> 
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>éngas</l>
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>enga</l> 
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p3"/><s n="sg"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>énga</l>
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>engamos</l> 
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>engámos</l>
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_sin_nos_ast"/>
+  </e>
+
+<e>
+        <p>
+          <l>engámo</l>
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+  </e>
+
+
+      <e>
+        <p>
+          <l>engáis</l> 
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>engáis</l>
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>engan</l> 
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p3"/><s n="pl"/></r> 
+        </p>
+      </e>
+	  
+<e>
+        <p>
+          <l>éngan</l>
+          <r>ener<s n="vblex"/><s n="prs"/><s n="p3"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>endré</l> 
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>endré</l>
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p1"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>endrás</l> 
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>endrás</l>
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+
+      <e>
+        <p>
+          <l>endrá</l> 
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p3"/><s n="sg"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>endrá</l>
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>endremos</l> 
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>endrémos</l>
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_sin_nos_ast"/>
+  </e>
+<e>
+        <p>
+          <l>endrémo</l>
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>endréis</l> 
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>endréis</l>
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>endrán</l> 
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p3"/><s n="pl"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>endrán</l>
+          <r>ener<s n="vblex"/><s n="fti"/><s n="p3"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+	  
+      <e>
+        <p>
+          <l>endría</l> 
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p1"/><s n="sg"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>endría</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p1"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+
+      <e>
+        <p>
+          <l>endríes</l> 
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>endríes</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>endría</l> 
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p3"/><s n="sg"/></r> 
+        </p>
+      </e>	  
+
+<e>
+        <p>
+          <l>endría</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p3"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>endríamos</l> 
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>endríamos</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_sin_nos_ast"/>
+  </e>
+<e>
+        <p>
+          <l>endríamo</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+  </e>
+
+<e r="LR">
+        <p>
+          <l>endríemos</l> 
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p1"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e r="LR">
+        <p>
+          <l>endríemos</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_sin_nos_ast"/>
+  </e>
+<e r="LR">
+        <p>
+          <l>endríemo</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p1"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_nos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>endríais</l> 
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e>
+        <p>
+          <l>endríais</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+
+<e r="LR">
+        <p>
+          <l>endríeis</l> 
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+<e r="LR">
+        <p>
+          <l>endríeis</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+
+      <e>
+        <p>
+          <l>endríen</l> 
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p3"/><s n="pl"/></r> 
+        </p>
+      </e>
+
+ <e>
+        <p>
+          <l>endríen</l>
+          <r>ener<s n="vblex"/><s n="cni"/><s n="p3"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>ener</l> 
+          <r>ener<s n="vblex"/><s n="inf"/></r> 
+        </p>
+      </e>
+	  
+<e>
+        <p>
+          <l>ene</l>
+          <r>ener<s n="vblex"/><s n="inf"/><j/></r>
+        </p>
+    <par n="cliticos_ast_1_clitico"/>
+  </e>
+<e>
+        <p>
+          <l>ené</l>
+          <r>ener<s n="vblex"/><s n="inf"/><j/></r>
+        </p>
+    <par n="cliticos_ast_2_cliticos"/>
+  </e>
+
+      <e>
+        <p>
+          <l>eniendo</l> 
+          <r>ener<s n="vblex"/><s n="ger"/></r> 
+        </p>
+      </e>
+ <e>
+        <p>
+          <l>eniéndo</l>
+          <r>ener<s n="vblex"/><s n="ger"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+
+      <e>
+        <p>
+          <l>eníu</l> 
+          <r>ener<s n="vblex"/><s n="pp"/><s n="m"/><s n="sg"/></r> 
+        </p>
+      </e>
+      <e>
+        <p>
+          <l>enida</l> 
+          <r>ener<s n="vblex"/><s n="pp"/><s n="f"/><s n="sg"/></r> 
+        </p>
+      </e>
+      <e>
+        <p>
+          <l>enío</l> 
+          <r>ener<s n="vblex"/><s n="pp"/><s n="nt"/><s n="sg"/></r> 
+        </p>
+      </e>
+      <e>
+        <p>
+          <l>eníos</l> 
+          <r>ener<s n="vblex"/><s n="pp"/><s n="m"/><s n="pl"/></r> 
+        </p>
+      </e>
+      <e>
+        <p>
+          <l>eníes</l> 
+          <r>ener<s n="vblex"/><s n="pp"/><s n="f"/><s n="pl"/></r> 
+        </p>
+      </e>
+      <e>
+        <p>
+          <l>en</l> 
+          <r>ener<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>en</l>
+          <r>ener<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast_1_clitico"/>
+  </e>
+
+<e>
+        <p>
+          <l>én</l>
+          <r>ener<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/><j/></r>
+        </p>
+    <par n="cliticos_ast_2_cliticos"/>
+  </e>
+
+      <e>
+        <p>
+          <l>enéi</l> 
+          <r>ener<s n="vblex"/><s n="imp"/><s n="p2"/><s n="pl"/></r> 
+        </p>
+      </e>
+<e>
+        <p>
+          <l>enéi</l>
+          <r>ener<s n="vblex"/><s n="imp"/><s n="p2"/><s n="pl"/><j/></r>
+        </p>
+    <par n="cliticos_ast"/>
+  </e>
+    </pardef>
+
 
     <pardef n="t/ar__vblex">
 
@@ -142802,7 +143848,7 @@
 <e><i>calistr</i><par n="fal/ar__vblex"/></e>
 <e><i>call</i><par n="fal/ar__vblex"/></e>
 <e><i>calm</i><par n="fal/ar__vblex"/></e>
-<e><i>calt</i><par n="t/ener__vblex"/></e>
+<e><i>calt</i><par n="ct/ener__vblex"/></e>
 <e><i>caltri</i><par n="unvi/ar__vblex"/></e>
 <e><i>calumb</i><par n="fal/ar__vblex"/></e>
 <e><i>cambi</i><par n="unvi/ar__vblex"/></e>
@@ -143216,7 +144262,7 @@
 <e><i>entrasti</i><par n="unvi/ar__vblex"/></e>
 <e><i>entre</i><par n="xul/gar__vblex"/></e>
 <e><i>entrestall</i><par n="fal/ar__vblex"/></e>
-<e><i>entret</i><par n="t/ener__vblex"/></e>
+<e><i>entret</i><par n="ct/ener__vblex"/></e>
 <e><i>entr</i><par n="fal/ar__vblex"/></e>
 <e><i>entr</i><par n="sem/ar__vblex"/></e>
 <e><i>entroll</i><par n="fal/ar__vblex"/></e>
@@ -167559,7 +168605,7 @@
 <e><i>a<b/>rodapiellu</i><par n="tamién__adv"/></e>
 <e><i>abru</i><par n="xul/gar__vblex"/></e>
 <e><i>abrus</i><par n="fal/ar__vblex"/></e>
-<e><i>abst</i><par n="t/ener__vblex"/></e>
+<e><i>abst</i><par n="ct/ener__vblex"/></e>
 <e><i>a<b/>taragañaes</i><par n="tamién__adv"/></e>
 <e><i>a<b/>taramiellos</i><par n="tamién__adv"/></e>
 <e><i>a<b/>temporaes</i><par n="tamién__adv"/></e>
@@ -169619,11 +170665,11 @@
 <e><i>desaf</i><par n="tr/iar__vblex"/></e>
 <e><i>desdeñ</i><par n="us/u__n"/></e>
 <e><i>desenv</i><par n="v/olver__vblex"/></e>
-<e><i>det</i><par n="t/ener__vblex"/></e>
+<e><i>det</i><par n="ct/ener__vblex"/></e>
 <e><i>permit</i><par n="apurr/ir__vblex"/></e>
 <e><i>dirix</i><par n="apurr/ir__vblex"/></e>
-<e><i>disp</i><par n="p/oner__vblex"/></e>
-<e><i>comp</i><par n="p/oner__vblex"/></e>
+<e><i>disp</i><par n="esp/oner__vblex"/></e>
+<e><i>comp</i><par n="esp/oner__vblex"/></e>
 <e><i>distingu</i><par n="abat/íu__adj"/></e>
 <e><i>dulce</i><par n="amante__adj"/></e>
 <e><i>emocion</i><par n="fal/ar__vblex"/></e>
@@ -169679,7 +170725,7 @@
 <e><i>solicitante</i><par n="axente__n"/></e>
 
 <e><i>suministr</i><par n="fal/ar__vblex"/></e>
-<e><i>sup</i><par n="p/oner__vblex"/></e>
+<e><i>sup</i><par n="esp/oner__vblex"/></e>
 <e><i>sutrum</i><par n="apurr/ir__vblex"/></e>
 <e><i>tas</i><par n="fal/ar__vblex"/></e>
 <e><i>trav</i><par n="conf/esar__vblex"/></e>
@@ -171769,7 +172815,7 @@
 <e><i>taxist</i><par n="acróbat/a__n"/></e>
 <e><p><l>compar</l><r>compar</r></p><par n="tarr/ecer__vblex"/></e>
 <e><i>septuaxenari</i><par n="guap/u__adj"/></e>
-<e><i>ret</i><par n="t/ener__vblex"/></e>
+<e><i>ret</i><par n="ct/ener__vblex"/></e>
 <e><i>salud</i><par n="fal/ar__vblex"/></e>
 <e><p><l>salúd</l><r>salud</r></p><par n="fál/ar__vblex"/></e>
 <e><i>rescind</i><par n="apúrr/ir__vblex"/></e>
@@ -174280,7 +175326,7 @@
 <e><p><l>consúm</l><r>consum</r></p><par n="apúrr/ir__vblex"/></e>
 <e><i>contabili</i><par n="tara/zar__vblex"/></e>
 <e><p><l>contabilí</l><r>contabili</r></p><par n="tará/zar__vblex"/></e>
-<e><i>cont</i><par n="t/ener__vblex"/></e>
+<e><i>cont</i><par n="ct/ener__vblex"/></e>
 <e><i>contest</i><par n="fal/ar__vblex"/></e>
 <e><p><l>contést</l><r>contest</r></p><par n="fál/ar__vblex"/></e>
 <e><i>cor</i><par n="fal/ar__vblex"/></e>
@@ -174300,7 +175346,7 @@
 <e><p><l>delídi</l><r>delidi</r></p><par n="fál/ar__vblex"/></e>
 <e><i>democrati</i><par n="tara/zar__vblex"/></e>
 <e><p><l>democratí</l><r>democrati</r></p><par n="tará/zar__vblex"/></e>
-<e><i>dep</i><par n="p/oner__vblex"/></e>
+<e><i>dep</i><par n="esp/oner__vblex"/></e>
 <e><i>deposit</i><par n="fal/ar__vblex"/></e>
 <e><p><l>deposít</l><r>deposit</r></p><par n="fál/ar__vblex"/></e>
 <e><i>deriv</i><par n="fal/ar__vblex"/></e>
@@ -174322,7 +175368,7 @@
 <e><p><l>desarticúl</l><r>desarticul</r></p><par n="fál/ar__vblex"/></e>
 <e><i>descalifi</i><par n="man/car__vblex"/></e>
 <e><p><l>descalifí</l><r>descalifi</r></p><par n="mán/car__vblex"/></e>
-<e><i>descomp</i><par n="p/oner__vblex"/></e>
+<e><i>descomp</i><par n="esp/oner__vblex"/></e>
 <e><i>desconect</i><par n="fal/ar__vblex"/></e>
 <e><p><l>desconéct</l><r>desconect</r></p><par n="fál/ar__vblex"/></e>
 <e><i>desempeñ</i><par n="fal/ar__vblex"/></e>
@@ -174571,7 +175617,7 @@
 <e><p><l>impáct</l><r>impact</r></p><par n="fál/ar__vblex"/></e>
 <e><i>impermiabili</i><par n="tara/zar__vblex"/></e>
 <e><p><l>impermiabilí</l><r>impermiabili</r></p><par n="tará/zar__vblex"/></e>
-<e><i>imp</i><par n="p/oner__vblex"/></e>
+<e><i>imp</i><par n="esp/oner__vblex"/></e>
 <e><i>imprim</i><par n="apurr/ir__vblex"/></e>
 <e><p><l>imprím</l><r>imprim</r></p><par n="apúrr/ir__vblex"/></e>
 <e><i>improvis</i><par n="fal/ar__vblex"/></e>
@@ -174610,7 +175656,7 @@
 <e><p><l>interconéct</l><r>interconect</r></p><par n="fál/ar__vblex"/></e>
 <e><i>intern</i><par n="fal/ar__vblex"/></e>
 <e><p><l>intérn</l><r>intern</r></p><par n="fál/ar__vblex"/></e>
-<e><i>interp</i><par n="p/oner__vblex"/></e>
+<e><i>interp</i><par n="esp/oner__vblex"/></e>
 <e><i>interrelacion</i><par n="fal/ar__vblex"/></e>
 <e><p><l>interrelación</l><r>interrelacion</r></p><par n="fál/ar__vblex"/></e>
 <e><i>intoxi</i><par n="man/car__vblex"/></e>
@@ -174734,7 +175780,7 @@
 <e><i>preseleccion</i><par n="fal/ar__vblex"/></e>
 <e><p><l>preselección</l><r>preseleccion</r></p><par n="fál/ar__vblex"/></e>
 <e><i>pres</i><par n="s/entir__vblex"/></e>
-<e><i>presup</i><par n="p/oner__vblex"/></e>
+<e><i>presup</i><par n="esp/oner__vblex"/></e>
 <e><i>presupuest</i><par n="fal/ar__vblex"/></e>
 <e><p><l>presupuést</l><r>presupuest</r></p><par n="fál/ar__vblex"/></e>
 <e><i>preval</i><par n="tarr/ecer__vblex"/></e>
@@ -174800,7 +175846,7 @@
 <e><i>recit</i><par n="fal/ar__vblex"/></e>
 <e><p><l>recít</l><r>recit</r></p><par n="fál/ar__vblex"/></e>
 <e><i>recl</i><par n="infl/uyir__vblex"/></e>
-<e><i>recomp</i><par n="p/oner__vblex"/></e>
+<e><i>recomp</i><par n="esp/oner__vblex"/></e>
 <e><i>recond</i><par n="cond/ucir__vblex"/></e>
 <e><i>reconsider</i><par n="fal/ar__vblex"/></e>
 <e><p><l>reconsidér</l><r>reconsider</r></p><par n="fál/ar__vblex"/></e>
@@ -174877,7 +175923,7 @@
 <e><i>replante</i><par n="xul/gar__vblex"/></e>
 <e><p><l>replanté</l><r>replante</r></p><par n="xúl/gar__vblex"/></e>
 <e><i>rep</i><par n="p/oblar__vblex"/></e>
-<e><i>rep</i><par n="p/oner__vblex"/></e>
+<e><i>rep</i><par n="esp/oner__vblex"/></e>
 <e><i>report</i><par n="fal/ar__vblex"/></e>
 <e><p><l>repórt</l><r>report</r></p><par n="fál/ar__vblex"/></e>
 <e><i>repos</i><par n="fal/ar__vblex"/></e>
@@ -174984,7 +176030,7 @@
 <e><p><l>abúx</l><r>abux</r></p><par n="tará/zar__vblex"/></e>
 <e><i>soborn</i><par n="fal/ar__vblex"/></e>
 <e><p><l>abúx</l><r>abux</r></p><par n="fál/ar__vblex"/></e>
-<e><i>sobrep</i><par n="p/oner__vblex"/></e>
+<e><i>sobrep</i><par n="esp/oner__vblex"/></e>
 <e><i>sobres</i><par n="v/alir__vblex"/></e>
 <e><i>sobreviv</i><par n="apurr/ir__vblex"/></e>
 <e><p><l>sobrevív</l><r>sobreviv</r></p><par n="apúrr/ir__vblex"/></e>
@@ -175005,7 +176051,7 @@
 <e><p><l>sopórt</l><r>soport</r></p><par n="fál/ar__vblex"/></e>
 <e><i>sorte</i><par n="fal/ar__vblex"/></e>
 <e><p><l>sorté</l><r>sorte</r></p><par n="fál/ar__vblex"/></e>
-<e><i>sost</i><par n="t/ener__vblex"/></e>
+<e><i>sost</i><par n="ct/ener__vblex"/></e>
 <e><i>subcontrat</i><par n="fal/ar__vblex"/></e>
 <e><p><l>subcontrát</l><r>subcontrat</r></p><par n="fál/ar__vblex"/></e>
 <e><i>sublev</i><par n="fal/ar__vblex"/></e>
