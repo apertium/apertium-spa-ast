@@ -7514,6 +7514,95 @@ ojalá llueva -> yá que llueva
      </action>
 </rule>
 
+<!--
+regla TE01: te + verbo -> verbo + te enclítico
+te vieron -> viéronte
+te compraré -> voi mercate
+-->
+<rule>
+      <pattern>
+        <pattern-item n="nom"/>
+        <pattern-item n="verb"/>
+      </pattern>
+      <action>
+        <choose>
+          <when>
+            <test>
+              <and>
+                <equal caseless="yes">
+                  <clip pos="1" side="sl" part="lem"/>
+                  <lit v="te"/>
+                </equal>
+                <equal caseless="yes">
+                  <clip pos="2" side="sl" part="temps"/>
+                  <lit-tag v="fti"/>
+                </equal>
+              </and>
+            </test>
+            <out>
+              <lu>
+                <get-case-from pos="2">
+                  <lit v="dir"/>
+                </get-case-from>
+                <lit-tag v="vblex.pri"/>
+                <clip pos="2" side="tl" part="persona"/>
+                <clip pos="2" side="tl" part="gen"/>
+                <clip pos="2" side="tl" part="nbr"/>
+              </lu>
+              <b/>
+              <lu><lit-tag v="a"/></lu>
+              <mlu>
+                <lu>
+                  <clip pos="2" side="tl" part="lem"/>
+                  <clip pos="2" side="tl" part="a_verb"/>
+                  <lit-tag v="inf"/>
+                </lu>
+                <lu>
+                  <get-case-from pos="1">
+                    <lit v="te"/>
+                  </get-case-from>
+                  <lit-tag v="prn.enc.p2.mf.sg"/>
+                </lu>
+              </mlu>
+            </out>
+          </when>
+          <when>
+            <test>
+              <equal caseless="yes">
+                <clip pos="1" side="sl" part="lem"/>
+                <lit v="te"/>
+              </equal>
+            </test>
+            <out>
+              <lu><lit-tag v="a"/></lu>
+              <mlu>
+                <lu>
+                  <clip pos="2" side="tl" part="whole"/>
+                </lu>
+                <lu>
+                  <get-case-from pos="1">
+                    <lit v="te"/>
+                  </get-case-from>
+                  <lit-tag v="prn.enc.p2.mf.sg"/>
+                </lu>
+              </mlu>
+            </out>
+          </when>
+          <otherwise>
+            <out>
+              <lu>
+                <clip pos="1" side="tl" part="whole"/>
+              </lu>
+              <b/>
+              <lu>
+                <clip pos="2" side="tl" part="whole"/>
+              </lu>
+            </out>
+          </otherwise>
+        </choose>
+      </action>
+</rule>
+
 
     <rule>
       <!-- REGLA 0: DETERMINANT -->
@@ -90413,5 +90502,4 @@ regla recién + participio -> ACABANTE + infinitivo
 
     </section-rules>
 </transfer>
-
 

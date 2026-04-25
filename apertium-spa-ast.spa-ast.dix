@@ -1761,7 +1761,7 @@
 
 <e r="LR"><p><l>lo<s n="prn"/><s n="enc"/></l><r>lu<s n="prn"/><s n="enc"/></r></p></e>
 <e r="RL"><p><l>lo<s n="prn"/><s n="pro"/></l><r>lu<s n="prn"/><s n="enc"/></r></p></e>
-<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></l><r>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></r></p></e>
+<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></l><r>lu<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></r></p></e>
 <e r="RL"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="sg"/></l><r>lu<s n="prn"/><s n="enc"/><s n="p3"/><s n="f"/><s n="sg"/></r></p></e>
 <e r="RL"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="pl"/></l><r>lu<s n="prn"/><s n="enc"/><s n="p3"/><s n="m"/><s n="pl"/></r></p></e>
 <e r="RL"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="pl"/></l><r>lu<s n="prn"/><s n="enc"/><s n="p3"/><s n="f"/><s n="pl"/></r></p></e>
@@ -1769,11 +1769,11 @@
 
 <e r="RL"><p><l>lo<s n="prn"/><s n="pro"/></l><r>lo<s n="prn"/><s n="pro"/></r></p></e>
 <e r="RL"><p><l>lo<s n="prn"/><s n="pro"/></l><r>lu<s n="prn"/><s n="pro"/></r></p></e>
-<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></l><r>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></r></p></e>
-<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="sg"/></l><r>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="sg"/></r></p></e>
-<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="pl"/></l><r>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="pl"/></r></p></e>
-<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="pl"/></l><r>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="pl"/></r></p></e>
-<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="nt"/><s n="sg"/></l><r>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="nt"/><s n="sg"/></r></p></e>
+<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></l><r>lu<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></r></p></e>
+<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="sg"/></l><r>lu<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="sg"/></r></p></e>
+<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="pl"/></l><r>lu<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="pl"/></r></p></e>
+<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="pl"/></l><r>lu<s n="prn"/><s n="pro"/><s n="p3"/><s n="f"/><s n="pl"/></r></p></e>
+<e r="LR"><p><l>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="nt"/><s n="sg"/></l><r>lu<s n="prn"/><s n="pro"/><s n="p3"/><s n="nt"/><s n="sg"/></r></p></e>
 <e><p><l>me<s n="prn"/><s n="enc"/></l><r>me<s n="prn"/><s n="enc"/></r></p></e>
 <e><p><l>me<s n="prn"/><s n="pro"/></l><r>me<s n="prn"/><s n="pro"/></r></p></e>
 <e><p><l>mismo<s n="prn"/><s n="tn"/></l><r>mesmu<s n="prn"/><s n="tn"/></r></p></e>
