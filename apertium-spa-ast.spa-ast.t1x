@@ -20331,11 +20331,91 @@ regla EGV25b pronombre_procl + verbo + prep
 
 -->
 
-    
-    <rule>
-      <pattern>
-        <pattern-item n="prnpro"/>
-        <pattern-item n="verb"/>
+	    <rule>
+	      <pattern>
+	        <pattern-item n="prnproref"/>
+	        <pattern-item n="verb"/>
+		<pattern-item n="prep"/>
+	      </pattern>
+	      <action>
+	      <choose>
+			<when>
+				<test>
+					<equal caseless="yes">
+						<clip pos="2" side="sl" part="temps"/>
+						<lit-tag v="fti"/>
+					</equal>
+				</test>
+	          <out>
+				  <lu>
+					<get-case-from pos="2">
+					<lit v="dir"/>
+					</get-case-from>	            
+			  		<lit-tag v="vblex.pri"/>
+		            <clip pos="2" side="tl" part="persona"/>
+		            <clip pos="2" side="tl" part="gen"/>
+		            <clip pos="2" side="tl" part="nbr"/>
+		          </lu>
+				  <b/>
+				  <lu><lit-tag v="a"/></lu>
+				  <mlu>
+				  <lu>
+		            <clip pos="2" side="tl" part="lem"/>
+		            <clip pos="2" side="tl" part="a_verb"/>
+					<lit-tag v="inf"/>
+		          </lu>		  
+	            <lu>
+				<get-case-from pos="2">
+	                <clip pos="1" side="tl" part="lem"/>
+	              </get-case-from>
+	              <lit-tag v="prn.enc.ref"/>
+	              <clip pos="1" side="tl" part="persona"/>
+	              <clip pos="1" side="tl" part="gen"/>
+	              <clip pos="1" side="tl" part="nbr"/>
+	            </lu></mlu>
+			  <b/>
+		      <lu>
+		        <clip pos="3" side="tl" part="whole"/>
+		      </lu>
+	         </out> 
+			</when>		
+	        <otherwise>
+	         <out>
+	           
+	           <lu><lit-tag v="a"/></lu>
+		    <mlu><lu>
+	              <get-case-from pos="1">
+	                <clip pos="2" side="tl" part="lem"/>
+	              </get-case-from>
+	              <clip pos="2" side="tl" part="a_verb"/>
+	              <clip pos="2" side="tl" part="temps"/>
+	              <clip pos="2" side="tl" part="persona"/>
+	              <clip pos="2" side="tl" part="nbr"/>
+	            </lu>
+	            <lu>
+	              <get-case-from pos="2">
+	                <clip pos="1" side="tl" part="lem"/>
+	              </get-case-from>
+	              <lit-tag v="prn.enc.ref"/>
+	              <clip pos="1" side="tl" part="persona"/>
+	              <clip pos="1" side="tl" part="gen"/>
+	              <clip pos="1" side="tl" part="nbr"/>
+	            </lu></mlu>
+			  <b/>
+		      <lu>
+		        <clip pos="3" side="tl" part="whole"/>
+		      </lu>
+	         </out> 
+	       </otherwise>
+	      </choose>
+	     </action>
+	    </rule>
+
+	    
+	    <rule>
+	      <pattern>
+	        <pattern-item n="prnpro"/>
+	        <pattern-item n="verb"/>
 	<pattern-item n="prep"/>
       </pattern>
       <action>
@@ -90413,5 +90493,3 @@ regla recién + participio -> ACABANTE + infinitivo
 
     </section-rules>
 </transfer>
-
-
